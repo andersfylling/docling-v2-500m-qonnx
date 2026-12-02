@@ -1,0 +1,7 @@
+# The optimized model bundle and pinned CPU runtime use Git LFS.
+models/processor/tokenizer.json filter=lfs diff=lfs merge=lfs -text
+models/vis_dyn_int8_clean/vision.onnx filter=lfs diff=lfs merge=lfs -text
+models/mtp_q8/*.onnx filter=lfs diff=lfs merge=lfs -text
+models/mtp_q8/*.weights filter=lfs diff=lfs merge=lfs -text
+models/mtp_q8/embed.f32 filter=lfs diff=lfs merge=lfs -text
+runtime/linux-x64/libonnxruntime*.so* filter=lfs diff=lfs merge=lfs -text

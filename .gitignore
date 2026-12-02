@@ -1,0 +1,22 @@
+# Private research workspace and local environments
+/research/
+/.venv/
+.env
+.env.*
+
+# Local build products and caches
+.zig-cache/
+zig-out/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Local inference inputs and output files
+*.page
+*.ids
+!/docling-ort/tests/fixtures/sample.ids
+*.doclang
+*.tmp
