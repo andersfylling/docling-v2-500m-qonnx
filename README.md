@@ -39,3 +39,5 @@ The model is based on [IBM Granite Docling V2 500M](models/README.md). The quant
 Both ran on the same four CPU cores with a 2,048-token cap. Inference quantiles cover completed pages and exclude model load, rendering, and preprocessing. The quantized ONNX path was **3.48× faster** on the median paired page; p99 is close to the slowest observed run in this small sample. Agreement is measured on the 17 pages both engines completed, not against ParseBench ground truth.
 
 See [comparison.md](comparison.md) for side-by-side images of the five pages where the outputs differed most, using higher-cap retries where available.
+
+A full [ParseBench 2](https://github.com/run-llama/ParseBench#parsebench-2) run is underway; results are pending.
